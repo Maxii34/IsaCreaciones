@@ -1,0 +1,665 @@
+
+body {
+    font-family: 'Epilogue', sans-serif;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    white-space: nowrap;
+    border-bottom: 1px solid #e5e0eb;
+    background-color: #ffffff;
+    padding: 1rem 2.5rem;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.header-icon {
+    width: 2rem;
+    height: 2rem;
+    color: #9947eb;
+}
+
+.header-icon .material-symbols-outlined {
+    font-size: 1.875rem;
+}
+
+.header-title {
+    color: #141118;
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+}
+
+.header-nav {
+    display: none;
+    flex: 1;
+    justify-content: flex-end;
+    gap: 2rem;
+}
+
+.header-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2.25rem;
+}
+
+.header-link {
+    color: #141118;
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.header-link:hover {
+    color: #9947eb;
+}
+
+.header-button {
+    display: flex;
+    min-width: 84px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 0.75rem;
+    height: 2.5rem;
+    padding: 0 1.5rem;
+    background-color: #9947eb;
+    color: #ffffff;
+    font-size: 0.875rem;
+    font-weight: 700;
+    border: none;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+}
+
+.header-button span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.header-button:hover {
+    background-color: rgba(153, 71, 235, 0.9);
+}
+
+.header-menu-mobile {
+    display: block;
+    color: #141118;
+}
+
+.header-menu-mobile .material-symbols-outlined {
+    font-size: 1.875rem;
+}
+
+@media (min-width: 768px) {
+    .header-nav {
+        display: flex;
+    }
+    
+    .header-menu-mobile {
+        display: none;
+    }
+}
+
+/*Sector hero*/
+
+/* Hero.css */
+.hero {
+    position: relative;
+    background-color: #ffffff;
+    padding: 3rem 1.5rem;
+    overflow: hidden;
+}
+
+.hero-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: left;
+}
+
+.hero-label {
+    color: #9947eb;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+}
+
+.hero-title {
+    color: #141118;
+    font-size: 2.25rem;
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+}
+
+.hero-highlight {
+    color: #9947eb;
+}
+
+.hero-description {
+    color: #756388;
+    font-size: 1.125rem;
+    font-weight: 400;
+    line-height: 1.75;
+    max-width: 500px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+    padding-top: 0.5rem;
+}
+
+.hero-button-primary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.75rem;
+    height: 3rem;
+    padding: 0 2rem;
+    background-color: #9947eb;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 10px 15px rgba(153, 71, 235, 0.3);
+    transition: all 0.3s;
+}
+
+.hero-button-primary:hover {
+    box-shadow: 0 20px 25px rgba(153, 71, 235, 0.4);
+    transform: translateY(-2px);
+}
+
+.hero-button-secondary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.75rem;
+    height: 3rem;
+    padding: 0 2rem;
+    background-color: rgba(153, 71, 235, 0.1);
+    color: #9947eb;
+    font-size: 1rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.hero-button-secondary:hover {
+    background-color: rgba(153, 71, 235, 0.2);
+}
+
+.hero-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+    transform: rotate(2deg);
+    transition: transform 0.5s;
+}
+
+.hero-image:hover {
+    transform: rotate(0deg);
+}
+
+.hero-image-wrapper {
+    width: 100%;
+    height: 100%;
+    background-position: center;
+    background-size: cover;
+}
+
+@media (min-width: 768px) {
+    .hero {
+        padding: 5rem 5rem;
+    }
+    
+    .hero-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .hero-title {
+        font-size: 3.75rem;
+    }
+    
+    .hero-description {
+        font-size: 1.25rem;
+    }
+    
+    .hero-image {
+        aspect-ratio: 4 / 3;
+    }
+}
+
+/*Galeria*/
+
+/* GalleryHeader.css */
+.gallery-header {
+    padding: 4rem 1.5rem 1.5rem;
+    background-color: #f7f6f8;
+    text-align: center;
+}
+
+.gallery-header-title {
+    color: #141118;
+    font-size: 1.875rem;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+    margin-bottom: 0.75rem;
+}
+
+.gallery-header-description {
+    color: #756388;
+    max-width: 42rem;
+    margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+    .gallery-header {
+        padding-left: 5rem;
+        padding-right: 5rem;
+    }
+    
+    .gallery-header-title {
+        font-size: 2.25rem;
+    }
+}
+/*galeria grip*/
+
+/* GalleryGrid.css */
+.gallery-grid-section {
+    padding: 0 1.5rem 5rem;
+    background-color: #f7f6f8;
+}
+
+.gallery-grid-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 1rem;
+}
+
+/* Responsive breakpoints */
+@media (min-width: 640px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 768px) {
+    .gallery-grid-section {
+        padding-left: 5rem;
+        padding-right: 5rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .gallery-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/*Galeria cards*/
+
+/* GalleryCard.css */
+.gallery-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #fdfaff;
+    padding: 1rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 2px 10px rgba(153, 71, 235, 0.08);
+    transition: all 0.3s;
+    border: 1px solid rgba(161, 100, 235, 0.37);
+}
+
+.gallery-card:hover {
+    box-shadow: 0 12px 30px rgba(153, 71, 235, 0.15);
+    transform: translateY(-4px);
+}
+
+.gallery-card-image {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 1rem;
+    overflow: hidden;
+    margin-bottom: 1.25rem;
+    position: relative;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+    background-color: #f9fafb;
+}
+
+.gallery-card-image-inner {
+    width: 100%;
+    height: 100%;
+    background-position: center;
+    background-size: cover;
+    transition: transform 0.7s;
+}
+
+.gallery-card:hover .gallery-card-image-inner {
+    transform: scale(1.05);
+}
+
+.gallery-card-content {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    align-items: center;
+    text-align: center;
+    padding: 0 0.25rem;
+}
+
+.gallery-card-title {
+    color: #141118;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+    letter-spacing: -0.025em;
+}
+
+.gallery-card-description {
+    font-size: 0.875rem;
+    color: #756388;
+    font-weight: 500;
+    margin-bottom: 1.25rem;
+}
+
+.gallery-card-button-wrapper {
+    margin-top: auto;
+}
+
+.gallery-card-button {
+    background-color: rgba(161, 100, 235, 0.44);
+    color: #9947eb;
+    padding: 0.625rem 1.5rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.gallery-card-button:hover {
+    background-color: rgba(161, 100, 235, 0.51);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-card-button .material-symbols-outlined {
+    font-size: 1.125rem;
+    line-height: 1;
+}
+
+/*Redes*/
+
+/* SocialMedia.css */
+.social-media {
+    padding: 3rem 0;
+    background-color: #ffffff;
+    border-top: 1px solid #f3f4f6;
+}
+
+.social-media-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    text-align: center;
+}
+
+.social-media-title {
+    color: #141118;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+.social-media-links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.social-media-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+}
+
+.social-media-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 9999px;
+    transition: transform 0.3s;
+}
+
+.social-media-link:hover .social-media-icon {
+    transform: scale(1.1);
+}
+
+.social-media-icon.instagram {
+    background-color: rgba(225, 48, 108, 0.1);
+    color: #E1306C;
+}
+
+.social-media-icon.facebook {
+    background-color: rgba(24, 119, 242, 0.1);
+    color: #1877F2;
+}
+
+.social-media-icon.tiktok {
+    background-color: #f9fafb;
+    color: #000000;
+}
+
+.social-media-icon .material-symbols-outlined {
+    font-size: 1.875rem;
+}
+
+.social-media-label {
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: #141118;
+    transition: color 0.3s;
+}
+
+.social-media-link:hover .social-media-label {
+    color: #9947eb;
+}
+
+@media (min-width: 640px) {
+    .social-media-links {
+        gap: 2rem;
+    }
+}
+
+/*Contacto*/
+
+/* Contact.css */
+.contact {
+    padding: 5rem 1.5rem;
+    background: linear-gradient(135deg, rgba(153, 71, 235, 0.05) 0%, rgba(153, 71, 235, 0.1) 50%, rgba(153, 71, 235, 0.05) 100%);
+}
+
+.contact-card {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 20px 25px rgba(0, 0, 0, 0.1);
+}
+
+.contact-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 9999px;
+    background-color: rgba(34, 197, 94, 0.1);
+    color: #22c55e;
+    margin-bottom: 1.5rem;
+}
+
+.contact-title {
+    font-size: 1.875rem;
+    font-weight: 700;
+    color: #141118;
+    margin-bottom: 1rem;
+}
+
+.contact-description {
+    color: #756388;
+    margin-bottom: 2rem;
+    line-height: 1.75;
+}
+
+.contact-button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    background-color: #25D366;
+    color: #ffffff;
+    font-weight: 700;
+    padding: 1rem 2rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    border: none;
+    cursor: pointer;
+    font-size: 1.125rem;
+    transition: all 0.3s;
+}
+
+.contact-button:hover {
+    background-color: #20bd5a;
+    box-shadow: 0 10px 15px rgba(37, 211, 102, 0.3);
+}
+
+@media (min-width: 640px) {
+    .contact-button {
+        width: auto;
+    }
+    
+    .contact-card {
+        padding: 3rem;
+    }
+}
+
+/*Footer*/
+
+/* Footer.css */
+.footer {
+    background-color: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    padding: 2.5rem 1.5rem;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.footer-logo .material-symbols-outlined {
+    color: #9947eb;
+    font-size: 1.5rem;
+}
+
+.footer-brand {
+    font-weight: 700;
+    color: #141118;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #756388;
+}
+
+.footer-link {
+    color: #756388;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-link:hover {
+    color: #9947eb;
+}
+
+.footer-copyright {
+    font-size: 0.875rem;
+    color: #9ca3af;
+}
+
+@media (min-width: 768px) {
+    .footer {
+        padding-left: 5rem;
+        padding-right: 5rem;
+    }
+    
+    .footer-container {
+        flex-direction: row;
+    }
+}
