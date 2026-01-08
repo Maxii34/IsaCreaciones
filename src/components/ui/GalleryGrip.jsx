@@ -1,6 +1,16 @@
+import { useEffect } from "react";
+import AOS from "aos";
+import "aos/dist/aos.css";
 import { GalleryCard } from "./GalleryCard";
 
 export const GalleryGrid = () => {
+  useEffect(() => {
+    AOS.init({
+      duration: 1000,
+      once: false,
+    });
+  }, []);
+
   const galleryItems = [
     {
       image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAdYMPNZi7kYSPM7qAQJHCQ3xW8uR5k_Qhm7-T3QbuUpW_Ea6k0v6MtLTST693jwW2wkHQ71zxUZenbGlrj58Qnwye944c19lYiIKYYD-EgoYmItXjiDC4wfpsF0bk8s4djzRuPrOysHzJtwEIGKDjdcg7OKSW2Pu-tL-BhqCIMRU4fSZTq19WZItioI_Dd03G5DlmN1QZ7vnnPeZiJRCWfutSD6IFQPiBNg2KBh0W1IU3tgR40YspXiHB7_tCWfbHPxod7Erk09NM",
@@ -29,16 +39,16 @@ export const GalleryGrid = () => {
       <div className="gallery-grid-container">
         <div className="gallery-grid">
           {galleryItems.map((item, index) => (
-            <GalleryCard 
-              key={index}
-              image={item.image}
-              title={item.title}
-              description={item.description}
-            />
+            <div key={index} data-aos="fade-up">
+              <GalleryCard
+                image={item.image}
+                title={item.title}
+                description={item.description}
+              />
+            </div>
           ))}
         </div>
       </div>
     </section>
   );
 };
-

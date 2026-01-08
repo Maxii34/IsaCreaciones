@@ -1,4 +1,4 @@
-
+import { BsEye } from "react-icons/bs";
 
 export const GalleryCard = ({ image, title, description }) => {
   return (
@@ -11,8 +11,7 @@ export const GalleryCard = ({ image, title, description }) => {
         <p className="gallery-card-description">{description}</p>
         <div className="gallery-card-button-wrapper">
           <button className="gallery-card-button">
-            Ver más
-            <span className="material-symbols-outlined">arrow_forward</span>
+            <BsEye /> Ver Más
           </button>
         </div>
       </div>

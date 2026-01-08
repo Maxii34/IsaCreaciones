@@ -10,7 +10,7 @@ export const Hero = () => {
             Tus ideas cobran vida en <span className="hero-highlight">porcelana fría</span>
           </h1>
           <p className="hero-description">
-            Creación de todo tipo de muñecos personalizados, ideales para eventos, tortas y regalos únicos que duran para siempre.
+            Diseñamos muñecos personalizados a pedido, perfectos para decorar tortas, sorprender con un regalo especial o destacar en cualquier evento. Cada creación es única y está hecha para perdurar en el tiempo.
           </p>
           <div className="hero-buttons">
             <button className="hero-button-primary">
