@@ -639,69 +639,96 @@ body {
 
 /* Footer.css */
 .footer {
-  background-color: #ffffff;
-  border-top: 1px solid #e5e7eb;
-  padding: 2.5rem 1.5rem;
+  background-color: #fcfbf9;
+  border-top: 1px solid #eaddcf;
+  padding: 50px 0 30px;
+  color: #6c757d;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .footer-container {
   max-width: 1200px;
   margin: 0 auto;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1.5rem;
 }
 
 .footer-logo {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 0.5rem;
+  text-align: center;
+  gap: 5px;
+  margin-bottom: 20px;
 }
 
-.footer-logo .material-symbols-outlined {
-  color: #9947eb;
-  font-size: 1.5rem;
+.footer-title {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #4a4a4a;
+  letter-spacing: 1px;
 }
 
 .footer-brand {
-  font-weight: 700;
-  color: #141118;
-}
-
-.footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 1.5rem;
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: #756388;
-}
-
-.footer-link {
-  color: #756388;
-  text-decoration: none;
-  transition: color 0.3s;
-}
-
-.footer-link:hover {
-  color: #9947eb;
-}
-
-.footer-copyright {
-  font-size: 0.875rem;
-  color: #9ca3af;
+  font-size: 14px;
+  color: #b08d75;
+  text-transform: uppercase;
+  letter-spacing: 2px;
 }
 
 @media (min-width: 768px) {
-  .footer {
-    padding-left: 5rem;
-    padding-right: 5rem;
+  .footer-logo {
+    align-items: flex-start;
+    text-align: left;
+    margin-bottom: 0;
   }
+}
 
-  .footer-container {
-    flex-direction: row;
+.footer-heading {
+  color: #4a4a4a;
+  font-weight: 700;
+  font-size: 16px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-link {
+  font-size: 15px;
+  color: #756388;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.footer-link:hover {
+  color: #b08d75;
+  transform: translateX(5px);
+}
+
+.footer-links {
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .footer-links {
+    text-align: left;
   }
+}
+
+.footer-copyright {
+  font-size: 13px;
+  color: #9ca3af;
+  text-align: center;
+  margin-top: 40px;
+  border-top: 1px solid rgba(0,0,0,0.05);
+  padding-top: 20px;
 }

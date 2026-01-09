@@ -1,29 +1,19 @@
-import { Container } from "react-bootstrap"
-import { Footer } from "./components/shared/Footer"
-import { Menu } from "./components/shared/Menu"
-import { Contacto } from "./components/ui/Contacto"
-import { Galeria } from "./components/ui/Galeria"
-import { GalleryGrid } from "./components/ui/GalleryGrip"
-import { Hero } from "./components/ui/Hero"
-import { RedesSociales } from "./components/ui/RedesSociales"
+import { BrowserRouter, Route, Routes } from "react-router";
+import { Inicio } from "./components/pages/Inicio";
+import { Footer } from "./components/shared/Footer";
+import { Menu } from "./components/shared/Menu";
+
 
 function App() {
-
   return (
-    <>
+    <BrowserRouter>
       <Menu />
-      <Container>
-    <main>
-      <Hero />
-      <Galeria />
-      <GalleryGrid />
-      <RedesSociales />
-      <Contacto />
-    </main>
-      </Container>
+      <Routes>
+        <Route path="/" element={<Inicio />} />
+      </Routes>
       <Footer />
-    </>
-  )
+    </BrowserRouter>
+  );
 }
 
-export default App
+export default App;

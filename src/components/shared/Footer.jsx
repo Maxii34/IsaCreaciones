@@ -1,28 +1,79 @@
+import { Col, Row, Container } from "react-bootstrap";
+import { Link } from "react-router";
+
 export const Footer = () => {
   return (
-    <>
-      <footer className="footer">
-        <div className="footer-container">
-          <div className="footer-logo">
-            <span className="material-symbols-outlined">palette</span>
-            <span className="footer-brand">Arte en Porcelana</span>
-          </div>
-          <div className="footer-links">
-            <a className="footer-link" href="#">
-              Términos y condiciones
-            </a>
-            <a className="footer-link" href="#">
-              Política de privacidad
-            </a>
-            <a className="footer-link" href="#">
-              Preguntas frecuentes
-            </a>
-          </div>
-          <div className="footer-copyright">
-            © 2023 Arte en Porcelana. Todos los derechos reservados.
-          </div>
+    <footer className="footer">
+      <Container className="footer-container">
+        
+        {/* Fila superior */}
+        <Row className="gy-4 align-items-center text-center text-md-start">
+          
+          {/* Columna 1: Marca y Eslogan */}
+          <Col xs={12} md={4} className="mb-3 mb-md-0">
+            <div className="footer-logo">
+              <h5 className="footer-title">IsaCreaciones</h5>
+              <span className="footer-brand">
+                Arte en Porcelana Fría
+              </span>
+            </div>
+          </Col>
+
+          {/* Columna 2: Información Útil */}
+          <Col xs={12} md={4}>
+            <div className="footer-links">
+                <h6 className="footer-heading">Información</h6>
+                <ul>
+                <li>
+                    <Link to="/contacto" className="footer-link">
+                    Contacto
+                    </Link>
+                </li>
+                <li>
+                    <Link to="/pedidos" className="footer-link">
+                    Pedidos Personalizados
+                    </Link>
+                </li>
+                <li>
+                    <Link to="/faq" className="footer-link">
+                    Preguntas frecuentes
+                    </Link>
+                </li>
+                </ul>
+            </div>
+          </Col>
+
+          {/* Columna 3: Cliente */}
+          <Col xs={12} md={4}>
+            <div className="footer-links">
+                <h6 className="footer-heading">Cliente</h6>
+                <ul>
+                <li>
+                    <Link to="/cuidados" className="footer-link">
+                    Cuidados de la pieza
+                    </Link>
+                </li>
+                <li>
+                    <Link to="/privacidad" className="footer-link">
+                    Política de privacidad
+                    </Link>
+                </li>
+                <li>
+                    <Link to="/sobre-mi" className="footer-link">
+                    Sobre la Artista
+                    </Link>
+                </li>
+                </ul>
+            </div>
+          </Col>
+        </Row>
+
+        {/* Fila inferior */}
+        <div className="footer-copyright">
+            © {new Date().getFullYear()} Arte en Porcelana. Hecho con ♥ por IsaCreaciones.
         </div>
-      </footer>
-    </>
+
+      </Container>
+    </footer>
   );
 };
