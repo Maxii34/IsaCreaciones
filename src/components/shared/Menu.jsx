@@ -1,34 +1,37 @@
 
 
+import { Navbar, Nav, Container, Button } from "react-bootstrap";
+import { Link } from "react-router-dom";
+
 export const Menu = () => {
   return (
-    <>
-      <header className="header">
-        <div className="header-logo">
-          <div className="header-icon">
-          </div>
-          <h2 className="header-title">Arte en Porcelana</h2>
-        </div>
-        <div className="header-nav">
-          <div className="header-nav-links">
-            <a className="header-link" href="#">
+    <Navbar
+      expand="lg"
+      className="header"
+      sticky="top"
+      bg="light"
+      data-bs-theme="light"
+    >
+      <Container>
+        <Navbar.Brand as={Link} to="/">
+          Arte en Porcelana
+        </Navbar.Brand>
+        <Navbar.Toggle aria-controls="basic-navbar-nav" />
+        <Navbar.Collapse id="basic-navbar-nav">
+          <Nav className="me-auto">
+            <Nav.Link as={Link} to="/" className="header-link">
               Inicio
-            </a>
-            <a className="header-link" href="#galeria">
+            </Nav.Link>
+            <Nav.Link href="#galeria" className="header-link">
               Galería
-            </a>
-            <a className="header-link" href="#contacto">
+            </Nav.Link>
+            <Nav.Link href="#contacto" className="header-link">
               Contacto
-            </a>
-          </div>
-          <button className="header-button">
-            <span>Login Admin</span>
-          </button>
-        </div>
-        <div className="header-menu-mobile">
-          <span className="material-symbols-outlined">menu</span>
-        </div>
-      </header>
-    </>
+            </Nav.Link>
+          </Nav>
+          <Button className="header-button">Login Admin</Button>
+        </Navbar.Collapse>
+      </Container>
+    </Navbar>
   );
 };
