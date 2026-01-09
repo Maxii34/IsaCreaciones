@@ -1,5 +1,6 @@
 import { Col, Row, Container } from "react-bootstrap";
-import { Link } from "react-router";
+import { Link } from "react-router-dom";
+import { FaInstagram } from "react-icons/fa";
 
 export const Footer = () => {
   return (
@@ -70,7 +71,20 @@ export const Footer = () => {
 
         {/* Fila inferior */}
         <div className="footer-copyright">
+          <span>
             © {new Date().getFullYear()} Arte en Porcelana. Hecho con ♥ por IsaCreaciones.
+          </span>
+          <div className="footer-signature">
+            <span className="footer-signature-label">Desarollado por:</span>
+            <a
+              href="https://instagram.com/codemax.dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-signature-link"
+            >
+              <FaInstagram /> CodeMax.Dev
+            </a>
+          </div>
         </div>
 
       </Container>

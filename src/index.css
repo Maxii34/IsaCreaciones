@@ -296,14 +296,11 @@ body {
 
 /* GalleryGrid.css */
 .gallery-grid-section {
-  padding: 0 1.5rem 5rem;
+  padding: 0px;
   background-color: #f7f6f8;
 }
 
-.gallery-grid-container {
-  max-width: 1200px;
-  margin: 0 auto;
-}
+
 
 .gallery-grid {
   display: grid;
@@ -321,8 +318,8 @@ body {
 
 @media (min-width: 768px) {
   .gallery-grid-section {
-    padding-left: 5rem;
-    padding-right: 5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
   }
 }
 
@@ -338,6 +335,7 @@ body {
 .gallery-card {
   display: flex;
   flex-direction: column;
+  height: 100%;
   background-color: #fdfaff;
   padding: 1rem;
   border-radius: 10px;
@@ -729,6 +727,48 @@ body {
   color: #9ca3af;
   text-align: center;
   margin-top: 40px;
-  border-top: 1px solid rgba(0,0,0,0.05);
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
   padding-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .footer-copyright {
+    justify-content: space-between;
+  }
+}
+
+.footer-signature {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+}
+
+@media (min-width: 768px) {
+  .footer-signature {
+    align-items: flex-end;
+  }
+}
+
+.footer-signature-label {
+  font-weight: 600;
+  color: #4a4a4a;
+  font-size: 14px;
+}
+
+.footer-signature-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #b08d75;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-signature-link:hover {
+  color: #9947eb;
 }
